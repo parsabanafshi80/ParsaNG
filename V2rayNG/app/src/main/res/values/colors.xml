@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ParsaNG Purple Palette -->
+
+    <color name="parsa_primary">#7C3AED</color>
+    <color name="parsa_primary_dark">#4C1D95</color>
+    <color name="parsa_primary_light">#A78BFA</color>
+
+    <color name="parsa_background">#171323</color>
+    <color name="parsa_surface">#241B35</color>
+    <color name="parsa_surface_variant">#302344</color>
+
+    <color name="parsa_text_primary">#F5F0FF</color>
+    <color name="parsa_text_secondary">#C4B5FD</color>
+
+    <color name="parsa_accent">#C084FC</color>
+    <color name="parsa_success">#4ADE80</color>
+    <color name="parsa_error">#F87171</color>
+
+</resources>
